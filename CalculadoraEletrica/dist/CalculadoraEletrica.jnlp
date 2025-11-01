@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="CalculadoraEletrica.jnlp">
+  <information>
+    <title>CalculadoraEletrica</title>
+    <vendor>carlo</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="lib\CalculadoraEletrica-Preloader.jar" size="3179" download="progress" />
+    <jar href="CalculadoraEletrica.jar" size="5210" download="eager" />
+  </resources>
+  <jfx:javafx-desc  width="800" height="600" main-class="calculadoraeletrica.CalculadoraEletrica"  name="CalculadoraEletrica"  preloader-class="calculadoraeletrica.preloader.CalculadoraEletrica_Preloader"/>
+  <update check="always"/>
+</jnlp>

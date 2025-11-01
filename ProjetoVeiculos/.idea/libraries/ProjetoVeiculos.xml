@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ProjetoVeiculos">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/ProjetoVeiculos.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

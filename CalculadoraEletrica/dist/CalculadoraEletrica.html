@@ -1,0 +1,45 @@
+<html><head>
+  <SCRIPT src="http://java.com/js/dtjava.js"></SCRIPT>
+<script>
+    function launchApplication(jnlpfile) {
+        dtjava.launch(            {
+                url : 'CalculadoraEletrica.jnlp',
+                jnlp_content : 'PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxqbmxwIHNwZWM9IjEuMCIgeG1sbnM6amZ4PSJodHRwOi8vamF2YWZ4LmNvbSIgaHJlZj0iQ2FsY3VsYWRvcmFFbGV0cmljYS5qbmxwIj4NCiAgPGluZm9ybWF0aW9uPg0KICAgIDx0aXRsZT5DYWxjdWxhZG9yYUVsZXRyaWNhPC90aXRsZT4NCiAgICA8dmVuZG9yPmNhcmxvPC92ZW5kb3I+DQogICAgPGRlc2NyaXB0aW9uPm51bGw8L2Rlc2NyaXB0aW9uPg0KICAgIDxvZmZsaW5lLWFsbG93ZWQvPg0KICA8L2luZm9ybWF0aW9uPg0KICA8cmVzb3VyY2VzPg0KICAgIDxqMnNlIHZlcnNpb249IjEuNisiIGhyZWY9Imh0dHA6Ly9qYXZhLnN1bi5jb20vcHJvZHVjdHMvYXV0b2RsL2oyc2UiLz4NCiAgICA8amFyIGhyZWY9ImxpYlxDYWxjdWxhZG9yYUVsZXRyaWNhLVByZWxvYWRlci5qYXIiIHNpemU9IjMxNzkiIGRvd25sb2FkPSJwcm9ncmVzcyIgLz4NCiAgICA8amFyIGhyZWY9IkNhbGN1bGFkb3JhRWxldHJpY2EuamFyIiBzaXplPSI1MjEwIiBkb3dubG9hZD0iZWFnZXIiIC8+DQogIDwvcmVzb3VyY2VzPg0KICA8amZ4OmphdmFmeC1kZXNjICB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgbWFpbi1jbGFzcz0iY2FsY3VsYWRvcmFlbGV0cmljYS5DYWxjdWxhZG9yYUVsZXRyaWNhIiAgbmFtZT0iQ2FsY3VsYWRvcmFFbGV0cmljYSIgIHByZWxvYWRlci1jbGFzcz0iY2FsY3VsYWRvcmFlbGV0cmljYS5wcmVsb2FkZXIuQ2FsY3VsYWRvcmFFbGV0cmljYV9QcmVsb2FkZXIiLz4NCiAgPHVwZGF0ZSBjaGVjaz0iYWx3YXlzIi8+DQo8L2pubHA+DQo='
+            },
+            {
+                javafx : '8.0+'
+            },
+            {}
+        );
+        return false;
+    }
+</script>
+
+<script>
+    function javafxEmbedcalculadoraeletrica() {
+        dtjava.embed(
+            {
+                id : 'calculadoraeletrica',
+                url : 'CalculadoraEletrica.jnlp',
+                placeholder : 'javafx-app-placeholder',
+                width : '800',
+                height : '600',
+                jnlp_content : 'PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxqbmxwIHNwZWM9IjEuMCIgeG1sbnM6amZ4PSJodHRwOi8vamF2YWZ4LmNvbSIgaHJlZj0iQ2FsY3VsYWRvcmFFbGV0cmljYS5qbmxwIj4NCiAgPGluZm9ybWF0aW9uPg0KICAgIDx0aXRsZT5DYWxjdWxhZG9yYUVsZXRyaWNhPC90aXRsZT4NCiAgICA8dmVuZG9yPmNhcmxvPC92ZW5kb3I+DQogICAgPGRlc2NyaXB0aW9uPm51bGw8L2Rlc2NyaXB0aW9uPg0KICAgIDxvZmZsaW5lLWFsbG93ZWQvPg0KICA8L2luZm9ybWF0aW9uPg0KICA8cmVzb3VyY2VzPg0KICAgIDxqMnNlIHZlcnNpb249IjEuNisiIGhyZWY9Imh0dHA6Ly9qYXZhLnN1bi5jb20vcHJvZHVjdHMvYXV0b2RsL2oyc2UiLz4NCiAgICA8amFyIGhyZWY9ImxpYlxDYWxjdWxhZG9yYUVsZXRyaWNhLVByZWxvYWRlci5qYXIiIHNpemU9IjMxNzkiIGRvd25sb2FkPSJwcm9ncmVzcyIgLz4NCiAgICA8amFyIGhyZWY9IkNhbGN1bGFkb3JhRWxldHJpY2EuamFyIiBzaXplPSI1MjEwIiBkb3dubG9hZD0iZWFnZXIiIC8+DQogIDwvcmVzb3VyY2VzPg0KICA8amZ4OmphdmFmeC1kZXNjICB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgbWFpbi1jbGFzcz0iY2FsY3VsYWRvcmFlbGV0cmljYS5DYWxjdWxhZG9yYUVsZXRyaWNhIiAgbmFtZT0iQ2FsY3VsYWRvcmFFbGV0cmljYSIgIHByZWxvYWRlci1jbGFzcz0iY2FsY3VsYWRvcmFlbGV0cmljYS5wcmVsb2FkZXIuQ2FsY3VsYWRvcmFFbGV0cmljYV9QcmVsb2FkZXIiLz4NCiAgPHVwZGF0ZSBjaGVjaz0iYWx3YXlzIi8+DQo8L2pubHA+DQo='
+            },
+            {
+                javafx : '8.0+'
+            },
+            {}
+        );
+    }
+    <!-- Embed FX application into web page once page is loaded -->
+    dtjava.addOnloadCallback(javafxEmbedcalculadoraeletrica);
+</script>
+
+</head><body>
+<h2>Test page for <b>CalculadoraEletrica</b></h2>
+  <b>Webstart:</b> <a href='CalculadoraEletrica.jnlp' onclick="return launchApplication('CalculadoraEletrica.jnlp');">click to launch this app as webstart</a><br><hr><br>
+
+  <!-- Applet will be inserted here -->
+  <div id='javafx-app-placeholder'></div>
+</body></html>

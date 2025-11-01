@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="TestaAVL1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/TestaAVL1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
